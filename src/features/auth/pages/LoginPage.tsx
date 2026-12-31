@@ -1,12 +1,9 @@
-import { useState } from "react";
-
 import {
   Box,
   Button,
   TextField,
   Typography,
   Link,
-  Alert,
   FormControlLabel,
   Checkbox
 } from "@mui/material";
@@ -27,8 +24,6 @@ function LoginPage() {
 
   const navigate = useNavigate();
 
-  const [success, setSuccess] = useState(false);
-
   const {
     register,
     handleSubmit,
@@ -43,9 +38,9 @@ function LoginPage() {
   });
 
   const onSubmit = (data: LoginFormData) => {
-    console.log("Login form data:", data);
+    console.log("Demo login:", data.email);
 
-    setSuccess(true);
+    navigate("/dashboard");
   };
 
   return (
@@ -59,12 +54,6 @@ function LoginPage() {
         onSubmit={handleSubmit(onSubmit)}
         noValidate
       >
-
-        {success && (
-          <Alert severity="success" sx={{ mb: 2 }}>
-            Login form validated successfully!
-          </Alert>
-        )}
 
         <TextField
           fullWidth
