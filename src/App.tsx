@@ -10,6 +10,9 @@ import RegisterPage from "./features/auth/pages/RegisterPage";
 
 import DashboardPage from "./features/dashboard/pages/DashboardPage";
 import PortfolioPage from "./features/portfolio/pages/PortfolioPage";
+import TransactionsPage from "./features/transactions/pages/TransactionsPage";
+import WatchlistPage from "./features/watchlist/pages/WatchlistPage";
+import AnalyticsPage from "./features/analytics/pages/AnalyticsPage";
 
 import MainLayout from "./components/layout/MainLayout";
 
@@ -54,6 +57,26 @@ function App() {
             </MainLayout>
           }
         />
+
+        <Route
+          path="/transactions"
+          element={
+            <MainLayout>
+              <TransactionsPage />
+            </MainLayout>
+          }
+        />
+
+        <Route
+          path="/watchlist"
+          element={
+            <MainLayout>
+              <WatchlistPage />
+            </MainLayout>
+          }
+        />
+
+        <Route path="/analytics" element={<AnalyticsPage />} />
       </Routes>
     </BrowserRouter>
   );

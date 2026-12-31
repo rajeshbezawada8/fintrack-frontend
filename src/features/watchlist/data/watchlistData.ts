@@ -1,0 +1,87 @@
+import type {
+  MarketInstrument,
+} from "../types/watchlistTypes";
+
+export const availableInstruments: MarketInstrument[] = [
+  {
+    id: 1,
+    name: "Reliance Industries",
+    symbol: "RELIANCE",
+    type: "STOCK",
+    exchange: "NSE",
+    currentPrice: 1350,
+    previousClose: 1330,
+  },
+  {
+    id: 2,
+    name: "Tata Consultancy Services",
+    symbol: "TCS",
+    type: "STOCK",
+    exchange: "NSE",
+    currentPrice: 3800,
+    previousClose: 3770,
+  },
+  {
+    id: 3,
+    name: "Infosys Limited",
+    symbol: "INFY",
+    type: "STOCK",
+    exchange: "NSE",
+    currentPrice: 1500,
+    previousClose: 1510,
+  },
+  {
+    id: 4,
+    name: "HDFC Bank",
+    symbol: "HDFCBANK",
+    type: "STOCK",
+    exchange: "NSE",
+    currentPrice: 1750,
+    previousClose: 1725,
+  },
+  {
+    id: 5,
+    name: "ICICI Bank",
+    symbol: "ICICIBANK",
+    type: "STOCK",
+    exchange: "NSE",
+    currentPrice: 1250,
+    previousClose: 1235,
+  },
+  {
+    id: 6,
+    name: "Wipro Limited",
+    symbol: "WIPRO",
+    type: "STOCK",
+    exchange: "NSE",
+    currentPrice: 450,
+    previousClose: 455,
+  },
+  {
+    id: 7,
+    name: "Nifty 50 ETF",
+    symbol: "NIFTYBEES",
+    type: "ETF",
+    exchange: "NSE",
+    currentPrice: 280,
+    previousClose: 278,
+  },
+  {
+    id: 8,
+    name: "HDFC Flexi Cap Fund",
+    symbol: "HDFCFLEXI",
+    type: "MUTUAL_FUND",
+    exchange: "MF",
+    currentPrice: 195,
+    previousClose: 193,
+  },
+];
+
+export const initialWatchlistIds: number[] = [
+  1,
+  2,
+  3,
+  4,
+  7,
+  8,
+];
