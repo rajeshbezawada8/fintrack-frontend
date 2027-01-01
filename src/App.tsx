@@ -13,6 +13,9 @@ import PortfolioPage from "./features/portfolio/pages/PortfolioPage";
 import TransactionsPage from "./features/transactions/pages/TransactionsPage";
 import WatchlistPage from "./features/watchlist/pages/WatchlistPage";
 import AnalyticsPage from "./features/analytics/pages/AnalyticsPage";
+import ReportsPage from "./features/reports/pages/ReportsPage";
+import ProfilePage from "./features/profile/pages/ProfilePage";
+import NotificationsPage from "./features/notifications/pages/NotificationsPage";
 
 import MainLayout from "./components/layout/MainLayout";
 
@@ -76,7 +79,41 @@ function App() {
           }
         />
 
-        <Route path="/analytics" element={<AnalyticsPage />} />
+        <Route
+          path="/analytics"
+          element={
+            <MainLayout>
+              <AnalyticsPage />
+            </MainLayout>
+          }
+        />
+
+        <Route
+          path="/reports"
+          element={
+            <MainLayout>
+              <ReportsPage />
+            </MainLayout>
+          }
+        />
+
+        <Route
+          path="/profile"
+          element={
+            <MainLayout>
+              <ProfilePage />
+            </MainLayout>
+          }
+        />
+
+        <Route
+          path="/notifications"
+          element={
+            <MainLayout>
+              <NotificationsPage />
+            </MainLayout>
+          }
+        />
       </Routes>
     </BrowserRouter>
   );

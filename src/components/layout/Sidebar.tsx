@@ -14,8 +14,10 @@ import ReceiptLongIcon from "@mui/icons-material/ReceiptLong";
 import VisibilityIcon from "@mui/icons-material/Visibility";
 import AnalyticsIcon from "@mui/icons-material/Analytics";
 import PersonIcon from "@mui/icons-material/Person";
+import NotificationsActiveIcon from "@mui/icons-material/NotificationsActive";
 
 import { useLocation, useNavigate } from "react-router-dom";
+import AssessmentIcon from "@mui/icons-material/Assessment";
 
 const menuItems = [
   {
@@ -47,6 +49,18 @@ const menuItems = [
     label: "Profile",
     path: "/profile",
     icon: <PersonIcon />,
+  },
+
+  {
+    label: "Reports",
+    path: "/reports",
+    icon: <AssessmentIcon />,
+  },
+
+  {
+    label: "Notifications",
+    path: "/notifications",
+    icon: <NotificationsActiveIcon />,
   },
 ];
 

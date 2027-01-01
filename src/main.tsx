@@ -3,6 +3,7 @@ import ReactDOM from "react-dom/client";
 
 import { ThemeProvider } from "@mui/material/styles";
 import CssBaseline from "@mui/material/CssBaseline";
+import { NotificationProvider } from "./features/notifications/context/NotificationContext";
 
 import App from "./App";
 import theme from "./theme/theme";
@@ -15,7 +16,11 @@ ReactDOM.createRoot(
   <React.StrictMode>
     <ThemeProvider theme={theme}>
       <CssBaseline />
-      <App />
+
+      <NotificationProvider>
+        <App />
+      </NotificationProvider>
+
     </ThemeProvider>
   </React.StrictMode>
 );
